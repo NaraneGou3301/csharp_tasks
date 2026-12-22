@@ -1,0 +1,14 @@
+/Users/mac/CSharpTasks/Practice3/bin/Debug/net10.0/Practice3
+/Users/mac/CSharpTasks/Practice3/bin/Debug/net10.0/Practice3.deps.json
+/Users/mac/CSharpTasks/Practice3/bin/Debug/net10.0/Practice3.runtimeconfig.json
+/Users/mac/CSharpTasks/Practice3/bin/Debug/net10.0/Practice3.dll
+/Users/mac/CSharpTasks/Practice3/bin/Debug/net10.0/Practice3.pdb
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.AssemblyInfoInputs.cache
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.AssemblyInfo.cs
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.csproj.CoreCompileInputs.cache
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.dll
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/refint/Practice3.dll
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.pdb
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/Practice3.genruntimeconfig.cache
+/Users/mac/CSharpTasks/Practice3/obj/Debug/net10.0/ref/Practice3.dll

@@ -1,0 +1,14 @@
+/Users/mac/CSharpTasks/Practice2/bin/Debug/net10.0/Practice2
+/Users/mac/CSharpTasks/Practice2/bin/Debug/net10.0/Practice2.deps.json
+/Users/mac/CSharpTasks/Practice2/bin/Debug/net10.0/Practice2.runtimeconfig.json
+/Users/mac/CSharpTasks/Practice2/bin/Debug/net10.0/Practice2.dll
+/Users/mac/CSharpTasks/Practice2/bin/Debug/net10.0/Practice2.pdb
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.AssemblyInfoInputs.cache
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.AssemblyInfo.cs
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.csproj.CoreCompileInputs.cache
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.dll
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/refint/Practice2.dll
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.pdb
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/Practice2.genruntimeconfig.cache
+/Users/mac/CSharpTasks/Practice2/obj/Debug/net10.0/ref/Practice2.dll
